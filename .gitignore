@@ -1,0 +1,6 @@
+data/
+.playwright-mcp/
+__pycache__/
+.env
+.env.*
+*.log
